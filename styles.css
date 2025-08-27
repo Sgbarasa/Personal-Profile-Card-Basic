@@ -1,0 +1,53 @@
+body {
+  font-family: 'crimson text', serif, sans-serif; ;
+  background: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: lightgrey;
+  padding: 36px;
+  border-radius: 20px;  /*how much the border curves--*/
+  box-shadow: 10px 10px 50px black;
+  text-align: center;
+  max-width: 450px;
+}
+
+.profile_photo img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; 
+  object-fit: cover;
+  border: 4px solid lightblue;
+  margin-bottom: 16px;
+}
+
+.name {
+  font-size: 32px;
+  color: black;
+}
+
+.about {
+  font-size: 16px;
+  color: black;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.social_media li {
+  margin: 10px;
+}
+
+.social_media a {
+  text-decoration: none;
+  color: rgb(3, 187, 248);
+  font-weight: 800;
+  transition: color 1s;
+}
+
+.social_media a:hover {
+  color: blue;
+}
