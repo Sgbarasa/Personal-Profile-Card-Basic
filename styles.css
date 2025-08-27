@@ -1,6 +1,6 @@
 body {
   font-family: 'crimson text', serif, sans-serif; ;
-  background: lightblue;
+  background-color: lightblue;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -8,7 +8,7 @@ body {
 }
 
 .card {
-  background: lightgrey;
+  background-color: lightgrey;
   padding: 36px;
   border-radius: 20px;  /*how much the border curves--*/
   box-shadow: 10px 10px 50px black;
